@@ -25,7 +25,7 @@ param location string = resourceGroup().location
   'japaneast'
   'southeastasia'
 ])
-param geoRedundancyLocation string = 'centralus'
+param geoRedundancyLocation string = 'northeurope'
 
 /*** VARIABLES ***/
 

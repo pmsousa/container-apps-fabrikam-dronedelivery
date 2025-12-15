@@ -65,6 +65,7 @@ Following the steps below will result in the creation of the following Azure res
     - `Microsoft.ManagedIdentity`
     - `Microsoft.OperationalInsights`
     - `Microsoft.ServiceBus`
+    - `Microsoft.AlertsManagement`
 
   - The subscription must have the following quota and SKU availability in the region you choose.
 
