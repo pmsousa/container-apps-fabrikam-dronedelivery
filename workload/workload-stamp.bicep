@@ -183,6 +183,7 @@ resource deliveryCosmosDb 'Microsoft.DocumentDB/databaseAccounts@2025-05-01-prev
       {
         locationName: location
         failoverPriority: 0
+        isZoneRedundant: false
       }
     ]
   }
@@ -232,6 +233,7 @@ resource packageMongoDb 'Microsoft.DocumentDB/databaseAccounts@2025-05-01-previe
       {
         locationName: location
         failoverPriority: 0
+        isZoneRedundant: false
       }
     ]
     databaseAccountOfferType: 'Standard'
@@ -364,6 +366,7 @@ resource droneSchedulerCosmosDb 'Microsoft.DocumentDB/databaseAccounts@2025-05-0
       {
         locationName: location
         failoverPriority: 0
+        isZoneRedundant: false
       }
     ]
   }
